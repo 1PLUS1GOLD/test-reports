@@ -1,0 +1,472 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for 1plus1gold/src/lib/admin/desk-agent-lines.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../../prettify.css" />
+    <link rel="stylesheet" href="../../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../../index.html">All files</a> / <a href="index.html">1plus1gold/src/lib/admin</a> desk-agent-lines.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">82.05% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>32/39</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">70.65% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>65/92</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">66.66% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>2/3</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">88.23% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>30/34</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">/**
+ * The agents' lines on each Product Desk row (Mukesh 2026-12-10, agenda 0Q): what sales_analyst and
+ * market_analyst say about a product, shown IN the cell it concerns, plus the market-vs-us demand
+ * behind them. The Desk is where agent proposals are decided (docs/agent-map.md §4).
+ *
+ *   sales_analyst   computed live (loadSalesDemand) — never a stale card: market_not_us → Retail
+ *                   (in the shop) or Customer (hidden); notify_waiting → Acquire (a supply question).
+ *   replenishment_planner  the latest buy-day plan (Mon / Thu, 12-21): a "Buy N from &lt;supplier&gt;?" line in
+ *                   Acquire, decided here (card "replenishment"); its target / have / buy feed each row's verdict.
+ *   market_analyst  the latest buy-day brief card (Mon / Thu, 12-21): each candidate with the analyst's act / hold →
+ *                   open + quiet + consolidate → Customer, price_check → Retail. An open / hide line
+ *                   carries `apply`: the Desk shows that row's own Open / Hide button beside it.
+ * The 16:00 pricing review's flags are already on the row (retail.flags) — product-desk-chain.ts.
+ */
+import "server-only";
+import type { SupabaseClient } from "@supabase/supabase-js";
+import { loadSalesDemand } from "@/lib/sales/sales-demand-load";
+import type { AgentLine } from "@/lib/admin/product-desk-chain";
+import type { MarketCandidate } from "@/lib/market/market-brief";
+import type { LineDecision, LineDecisions } from "@/lib/market/brief-decisions";
+&nbsp;
+export interface DeskDemand { marketPcs: number | null; ourUnits: number; waiting: number }
+&nbsp;
+/** The latest range review's verdict for a product (12-21): one answer per product, keep included. */
+export interface DeskVerdict { verdict: string; lineId: string | null; stock: { target: number; have: number; buy: number } | null }
+&nbsp;
+export interface DeskAgentView {
+  lines: Record&lt;string, AgentLine[]&gt;;
+  demand: Record&lt;string, DeskDemand&gt;;
+  /** Per product: the latest range review's verdict (12-21). Empty before the first verdict run. */
+  verdicts: Record&lt;string, DeskVerdict&gt;;
+  /** The latest market brief (each buy day since 12-21), when one ran in the last 7 days: its decision id, status, run day and brief. */
+  brief: { decisionId: string; status: string; week: string; brief: string } | null;
+}
+&nbsp;
+const WINDOW_DAYS = 14;
+&nbsp;
+export async function loadDeskAgentLines(db: SupabaseClient, now = new Date()): Promise&lt;DeskAgentView&gt; {
+  const [demand, briefRes, planRes] = await Promise.all([
+    loadSalesDemand(db, WINDOW_DAYS, now),
+    // The latest run's card (Monday or Thursday, 12-21) — not a fixed ISO-week key any more.
+    db.from("agent_decisions").select("id, status, action_payload")
+      .eq("agent_name", "market_analyst").eq("related_entity_type", "market_brief")
+      .gte("created_at", new Date(now.getTime() - 7 * 86_400_000).toISOString())
+      .order("created_at", { ascending: false }).limit(1).maybeSingle(),
+    // The latest buy-day replenishment plan (replenishment_planner, 12-21): how much to buy, per row.
+    db.from("agent_decisions").select("id, status, action_payload")
+      .eq("agent_name", "replenishment_planner").eq("related_entity_type", "replenishment_plan")
+      .gte("created_at", new Date(now.getTime() - 5 * 86_400_000).toISOString())
+      .order("created_at", { ascending: false }).limit(1).maybeSingle(),
+  ]);
+&nbsp;
+  const lines: Record&lt;string, AgentLine[]&gt; = {};
+  const add = (productId: string, l: AgentLine) =&gt; { (lines[productId] ??= []).push(l); };
+&nbsp;
+  for (const g of demand.gaps) {
+<span class="cstat-no" title="statement not covered" >    if (g.kind === "market_not_us") {</span>
+<span class="cstat-no" title="statement not covered" >      for (const p of g.products) {</span>
+<span class="cstat-no" title="statement not covered" >        add(p.id, g.shown</span>
+          ? { agent: "sales_analyst", cell: "retail", tone: "watch", text: `Dealers bought ${g.marketPcs} in ${WINDOW_DAYS} days; we sold none.` }
+          : { agent: "sales_analyst", cell: "customer", tone: "act", text: `Dealers bought ${g.marketPcs} in ${WINDOW_DAYS} days — hidden here.` });
+      }
+    } else {
+<span class="cstat-no" title="statement not covered" >      add(g.product.id, { agent: "sales_analyst", cell: "acquire", tone: "act", text: `${g.waiting} waiting on Notify me (${g.days} days).` });</span>
+    }
+  }
+&nbsp;
+  type Brief = { week?: string; runDay?: string; brief?: string; verdicts?: Record&lt;string, { verdict: string; lineId: string | null }&gt;; candidates?: MarketCandidate[]; suggestions?: { id: string; action: "act" | "hold"; why: string }[]; lineDecisions?: LineDecisions };
+  const card = briefRes.data as { id: string; status: string; action_payload: Brief } | null;
+  if (card) {
+    const why = new Map((card.action_payload.suggestions ?? <span class="branch-1 cbranch-no" title="branch not covered" >[])</span>.<span class="fstat-no" title="function not covered" >map((s</span>) =&gt; <span class="cstat-no" title="statement not covered" >[s.id, s])</span>);
+    for (const c of card.action_payload.candidates ?? <span class="branch-1 cbranch-no" title="branch not covered" >[]) {</span>
+      <span class="missing-if-branch" title="if path not taken" >I</span>if (!c.productId) <span class="cstat-no" title="statement not covered" >continue;</span>
+      const s = why.get(c.id);
+      const verdict = s ? <span class="branch-0 cbranch-no" title="branch not covered" >`${s.action === "act" ? "Do it now" : "Wait"} — ${s.why}` : c</span>.action;
+      const ask = c.kind === "open" ? "Open in the shop?" : c.kind === "quiet" || c.kind === "hide" ? "Hide from the shop?" : c.kind === "list" ? <span class="branch-0 cbranch-no" title="branch not covered" >"Add to the range?"</span>
+        : c.kind === "restock" ? <span class="branch-0 cbranch-no" title="branch not covered" >`Restock${c.stock ? ` — buy ${c.stock.buy}` : ""}?`</span>
+        : c.kind === "swap" ? `Open as the substitute for ${c.swapFor?.label ?? <span class="branch-1 cbranch-no" title="branch not covered" >"a shelf bar that cannot be supplied"}?</span>`
+        : c.kind === "consolidate" ? (c.inShop ? `Hide — sell ${c.sibling?.label ?? <span class="branch-1 cbranch-no" title="branch not covered" >"the same-weight bar"} </span>instead?` : `Keep hidden — sell ${c.sibling?.label ?? <span class="branch-1 cbranch-no" title="branch not covered" >"the same-weight bar"} </span>instead?`)
+        : "Check the price?";
+      // What the line's button does on the Desk (12-14): the Desk's own Open / Hide action for this row.
+      // A swap opens the SUBSTITUTE (this line's row); a restock is bought on the 17:30 buy list.
+      const apply: AgentLine["apply"] = c.kind === "open" || c.kind === "swap" ? "open"
+        : c.kind === "quiet" || c.kind === "hide" || (c.kind === "consolidate" &amp;&amp; c.inShop) ? "hide" : undefined;
+      if (c.kind === "swap" &amp;&amp; c.swapFor) {
+        add(c.swapFor.productId, { agent: "market_analyst", cell: "acquire", tone: "watch",
+          text: `Cannot be supplied — ${c.label} is proposed as its substitute (decide it on that row).` });
+      }
+      add(c.productId, {
+        agent: "market_analyst",
+        cell: c.kind === "price_check" ? "retail" : c.kind === "restock" ? <span class="branch-0 cbranch-no" title="branch not covered" >"acquire" : "</span>customer",
+        tone: s?.action === "act" ? <span class="branch-0 cbranch-no" title="branch not covered" >"act" : "</span>watch",
+        text: `${ask} ${verdict}`,
+        detail: `${c.action} ${verdict}`,
+        decide: { decisionId: card.id, lineId: c.id, current: card.action_payload.lineDecisions?.[c.id] ?? null, locked: card.status === "executed" },
+        ...(apply ? { apply } : {}),
+      });
+    }
+  }
+&nbsp;
+  const out: Record&lt;string, DeskDemand&gt; = {};
+  for (const p of demand.products) <span class="cstat-no" title="statement not covered" >out[p.id] = { marketPcs: p.marketPcs, ourUnits: p.units, waiting: p.waiting };</span>
+&nbsp;
+  // The plan's lines: one per shelf bar with something to buy — decided here like a brief line.
+  type PlanPayload = { lines?: Array&lt;{ id: string; productId: string; qty: number; supplier: string | null; action: string; why: string; target: number; have: number }&gt;; lineDecisions?: Record&lt;string, LineDecision&gt; };
+  const plan = planRes?.data as { id: string; status: string; action_payload: PlanPayload } | null;
+  const stockOf = new Map&lt;string, { target: number; have: number; buy: number }&gt;();
+  for (const l of plan?.action_payload.lines ?? []) {
+    stockOf.set(l.productId, { target: l.target, have: l.have, buy: l.qty });
+    if (l.qty &lt;= 0) continue;
+    const from = l.supplier === "stonex" ? <span class="branch-0 cbranch-no" title="branch not covered" >" from StoneX" : l</span>.supplier === "bullionking" ? " from BullionKing" : <span class="branch-1 cbranch-no" title="branch not covered" >"";</span>
+    add(l.productId, {
+      agent: "replenishment_planner", cell: "acquire", tone: l.action === "act" ? "act" : <span class="branch-1 cbranch-no" title="branch not covered" >"watch",</span>
+      text: `Buy ${l.qty}${from}? ${l.action === "act" ? "Do it now" : <span class="branch-1 cbranch-no" title="branch not covered" >"Wait"} </span>— ${l.why}`,
+      detail: `Buy ${l.qty}${from} (target ${l.target}, have ${l.have}). ${l.why}`,
+      decide: { decisionId: plan!.id, lineId: l.id, current: plan!.action_payload.lineDecisions?.[l.id] ?? <span class="branch-1 cbranch-no" title="branch not covered" >null, l</span>ocked: plan!.status === "executed", card: "replenishment" },
+    });
+  }
+&nbsp;
+  const verdicts: Record&lt;string, DeskVerdict&gt; = {};
+  for (const [id, v] of Object.entries(card?.action_payload.verdicts ?? {})) {
+    verdicts[id] = { verdict: v.verdict, lineId: v.lineId ?? null, stock: stockOf.get(id) ?? null };
+  }
+&nbsp;
+  return {
+    lines, demand: out, verdicts,
+    brief: card ? { decisionId: card.id, status: card.status, week: card.action_payload.runDay ?? <span class="branch-1 cbranch-no" title="branch not covered" >card.action_payload.week ?? <span class="branch-2 cbranch-no" title="branch not covered" >"</span>", b</span>rief: card.action_payload.brief ?? <span class="branch-1 cbranch-no" title="branch not covered" >"" }</span> : null,
+  };
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-22T03:37:14.104Z
+            </div>
+        <script src="../../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../../sorter.js"></script>
+        <script src="../../../../block-navigation.js"></script>
+    </body>
+</html>
+    

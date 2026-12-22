@@ -1,0 +1,706 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for 1plus1gold/src/lib/replenishment/plan.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../../prettify.css" />
+    <link rel="stylesheet" href="../../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../../index.html">All files</a> / <a href="index.html">1plus1gold/src/lib/replenishment</a> plan.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">98.46% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>128/130</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">81.9% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>86/105</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">97.72% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>43/44</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>76/76</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a>
+<a name='L131'></a><a href='#L131'>131</a>
+<a name='L132'></a><a href='#L132'>132</a>
+<a name='L133'></a><a href='#L133'>133</a>
+<a name='L134'></a><a href='#L134'>134</a>
+<a name='L135'></a><a href='#L135'>135</a>
+<a name='L136'></a><a href='#L136'>136</a>
+<a name='L137'></a><a href='#L137'>137</a>
+<a name='L138'></a><a href='#L138'>138</a>
+<a name='L139'></a><a href='#L139'>139</a>
+<a name='L140'></a><a href='#L140'>140</a>
+<a name='L141'></a><a href='#L141'>141</a>
+<a name='L142'></a><a href='#L142'>142</a>
+<a name='L143'></a><a href='#L143'>143</a>
+<a name='L144'></a><a href='#L144'>144</a>
+<a name='L145'></a><a href='#L145'>145</a>
+<a name='L146'></a><a href='#L146'>146</a>
+<a name='L147'></a><a href='#L147'>147</a>
+<a name='L148'></a><a href='#L148'>148</a>
+<a name='L149'></a><a href='#L149'>149</a>
+<a name='L150'></a><a href='#L150'>150</a>
+<a name='L151'></a><a href='#L151'>151</a>
+<a name='L152'></a><a href='#L152'>152</a>
+<a name='L153'></a><a href='#L153'>153</a>
+<a name='L154'></a><a href='#L154'>154</a>
+<a name='L155'></a><a href='#L155'>155</a>
+<a name='L156'></a><a href='#L156'>156</a>
+<a name='L157'></a><a href='#L157'>157</a>
+<a name='L158'></a><a href='#L158'>158</a>
+<a name='L159'></a><a href='#L159'>159</a>
+<a name='L160'></a><a href='#L160'>160</a>
+<a name='L161'></a><a href='#L161'>161</a>
+<a name='L162'></a><a href='#L162'>162</a>
+<a name='L163'></a><a href='#L163'>163</a>
+<a name='L164'></a><a href='#L164'>164</a>
+<a name='L165'></a><a href='#L165'>165</a>
+<a name='L166'></a><a href='#L166'>166</a>
+<a name='L167'></a><a href='#L167'>167</a>
+<a name='L168'></a><a href='#L168'>168</a>
+<a name='L169'></a><a href='#L169'>169</a>
+<a name='L170'></a><a href='#L170'>170</a>
+<a name='L171'></a><a href='#L171'>171</a>
+<a name='L172'></a><a href='#L172'>172</a>
+<a name='L173'></a><a href='#L173'>173</a>
+<a name='L174'></a><a href='#L174'>174</a>
+<a name='L175'></a><a href='#L175'>175</a>
+<a name='L176'></a><a href='#L176'>176</a>
+<a name='L177'></a><a href='#L177'>177</a>
+<a name='L178'></a><a href='#L178'>178</a>
+<a name='L179'></a><a href='#L179'>179</a>
+<a name='L180'></a><a href='#L180'>180</a>
+<a name='L181'></a><a href='#L181'>181</a>
+<a name='L182'></a><a href='#L182'>182</a>
+<a name='L183'></a><a href='#L183'>183</a>
+<a name='L184'></a><a href='#L184'>184</a>
+<a name='L185'></a><a href='#L185'>185</a>
+<a name='L186'></a><a href='#L186'>186</a>
+<a name='L187'></a><a href='#L187'>187</a>
+<a name='L188'></a><a href='#L188'>188</a>
+<a name='L189'></a><a href='#L189'>189</a>
+<a name='L190'></a><a href='#L190'>190</a>
+<a name='L191'></a><a href='#L191'>191</a>
+<a name='L192'></a><a href='#L192'>192</a>
+<a name='L193'></a><a href='#L193'>193</a>
+<a name='L194'></a><a href='#L194'>194</a>
+<a name='L195'></a><a href='#L195'>195</a>
+<a name='L196'></a><a href='#L196'>196</a>
+<a name='L197'></a><a href='#L197'>197</a>
+<a name='L198'></a><a href='#L198'>198</a>
+<a name='L199'></a><a href='#L199'>199</a>
+<a name='L200'></a><a href='#L200'>200</a>
+<a name='L201'></a><a href='#L201'>201</a>
+<a name='L202'></a><a href='#L202'>202</a>
+<a name='L203'></a><a href='#L203'>203</a>
+<a name='L204'></a><a href='#L204'>204</a>
+<a name='L205'></a><a href='#L205'>205</a>
+<a name='L206'></a><a href='#L206'>206</a>
+<a name='L207'></a><a href='#L207'>207</a>
+<a name='L208'></a><a href='#L208'>208</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">154x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">27x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">64x</span>
+<span class="cline-any cline-yes">41x</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-yes">27x</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">25x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">28x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">26x</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">28x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-yes">27x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">27x</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">14x</span>
+<span class="cline-any cline-yes">40x</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-yes">28x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-yes">22x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">/**
+ * The buy-day plan, computed (Mukesh 2026-12-21, replenishment_planner). Pure: every quantity, cost and
+ * total here is code (agent contract §0.2). The agent then picks WITHIN what this gives it — a quantity in
+ * [minQty, maxQty] and a supplier from `options` — and says why (lib/ai/agents/replenishment-planner.ts).
+ *
+ *   window      the days the stock bought today must cover: this run's collection day up to (not
+ *               including) the next buy day's collection day (lib/replenishment/buy-days).
+ *   target      ceil(window demand + safety), at least 1 (a display piece) for every shelf bar.
+ *   have        bars that ship today + pieces on open POs.
+ *   suggested   target − have;  minQty = expected demand only (no safety);  maxQty = room to buy ahead
+ *               (two windows of demand + safety) — for a dip, a holiday or a supplier going quiet.
+ *   supplier    each option priced per piece as it will be paid: landed (before any flat fee) + the card fee
+ *               + the supplier's flat order fee spread over the pieces bought from it. Baseline: the cheapest
+ *               option that can supply; a supplier whose lines cannot save its own flat fee loses them.
+ *   ceiling     own stock value now + this plan, against the setting; over it, the baseline trims slow,
+ *               then steady lines to their minimum, then drops slow lines — fast sellers last.
+ */
+import { safetyStock, windowDemand, type ClassSettings, type SalesClass } from "./demand";
+&nbsp;
+export type SupplierKey = "stonex" | "bullionking";
+&nbsp;
+export interface SupplierOption {
+  supplier: SupplierKey;
+  /** Landed cost per piece at today's spot, BEFORE the order / card fee. */
+  perPieceSgd: number;
+  /** Pieces the supplier can deliver for the next collection; null = not known. */
+  available: number | null;
+  /** Why this option cannot be used right now (outage, stale read, none held); null = usable. */
+  blocked: string | null;
+}
+&nbsp;
+export interface PlanInput {
+  productId: string;
+  label: string;
+  grams: number;
+  cls: SalesClass;
+  ratePerDay: number;
+  profile: number[];
+  /** Bars that ship today (own + consignment). */
+  inHand: number;
+  /** Own bars only (for the stock value). */
+  ownInHand: number;
+  onOrder: number;
+  options: SupplierOption[];
+  /** The range review's verdict for the product (keep / swap / hide …), when it gave one. */
+  rangeVerdict: string | null;
+}
+&nbsp;
+export interface PlanSettings extends ClassSettings { stockValueCeilingSgd: number }
+&nbsp;
+/** Per supplier: its flat fee per order (StoneX's shipment fee — supplier comparison `flatFreightSgd`) and
+ *  its card / payment fee % (suppliers.payment_fee_pct — a real cost, its own PO line). */
+export type FeeTerms = Record&lt;SupplierKey, { flatFeeSgd: number; cardFeePct: number }&gt;;
+&nbsp;
+export interface PlanLine {
+  id: string;
+  productId: string;
+  label: string;
+  cls: SalesClass;
+  ratePerDay: number;
+  windowDays: number;
+  demand: number;
+  safety: number;
+  target: number;
+  have: number;
+  suggested: number;
+  minQty: number;
+  maxQty: number;
+  options: Array&lt;SupplierOption &amp; { effectivePerPieceSgd: number }&gt;;
+  supplier: SupplierKey | null;
+  /** Code's reasons, in words (the baseline): the agent sees them and may differ within the bounds. */
+  notes: string[];
+  rangeVerdict: string | null;
+}
+&nbsp;
+export interface Plan {
+  runDay: string;
+  window: string[];
+  lines: PlanLine[];
+  ceiling: { ceilingSgd: number; stockValueNowSgd: number; planValueSgd: number; overBySgd: number };
+  /** The purchase orders the baseline lines make, per supplier. */
+  orders: Array&lt;{ supplier: SupplierKey; lines: number; pieces: number; valueSgd: number; feeSgd: number }&gt;;
+}
+&nbsp;
+const r2 = (n: number) =&gt; Math.round(n * 100) / 100;
+const DAY = 86_400_000;
+const dayList = (from: string, toExcl: string) =&gt; {
+  const out: string[] = [];
+  for (let t = Date.parse(`${from}T00:00:00Z`); t &lt; Date.parse(`${toExcl}T00:00:00Z`); t += DAY) out.push(new Date(t).toISOString().slice(0, 10));
+  return out;
+};
+&nbsp;
+/** The cover window: this run's collection day up to the next buy day's collection day. */
+export function coverWindow(collection: string, nextCollection: string): string[] {
+  return dayList(collection, nextCollection);
+}
+&nbsp;
+export function buildPlan(items: PlanInput[], ctx: { runDay: string; window: string[]; settings: PlanSettings; fees: FeeTerms }): Plan {
+  const { settings, fees, window } = ctx;
+  const lines: PlanLine[] = items.map((it) =&gt; {
+    const demand = windowDemand(it.ratePerDay, it.profile, window);
+    const safety = safetyStock(it.cls, demand, settings);
+    const target = Math.max(1, Math.ceil(demand + safety - 1e-9));
+    const have = Math.max(0, it.inHand) + Math.max(0, it.onOrder);
+    const suggested = Math.max(0, target - have);
+    const minQty = Math.max(0, Math.ceil(demand - 1e-9) - have);
+    const maxQty = Math.max(suggested, Math.ceil(2 * demand + safety - 1e-9) - have);
+    const notes: string[] = [];
+    if (it.cls === "slow") notes.push("slow seller: one display piece; more only after a customer orders");
+    if (it.rangeVerdict === "hide") notes.push("the range review proposes hiding it — buy nothing until that is decided");
+    return {
+      id: `buy:${it.productId}`, productId: it.productId, label: it.label, cls: it.cls, ratePerDay: r2(it.ratePerDay),
+      windowDays: window.length, demand: r2(demand), safety: r2(safety), target, have,
+      suggested: it.rangeVerdict === "hide" ? 0 : suggested, minQty: it.rangeVerdict === "hide" ? 0 : minQty, maxQty,
+      options: it.options.map((o) =&gt; ({ ...o, effectivePerPieceSgd: o.perPieceSgd })), supplier: null, notes, rangeVerdict: it.rangeVerdict,
+    };
+  });
+&nbsp;
+  // ── Supplier per line: card fee on every piece; a flat order fee spread over that supplier's pieces ──
+  const usable = (l: PlanLine, s: SupplierKey) =&gt; l.options.find((o) =&gt; o.supplier === s &amp;&amp; !o.blocked &amp;&amp; (o.available == null || <span class="branch-3 cbranch-no" title="branch not covered" >o.available &gt;= l.suggested))</span>;
+  const withCard = (o: SupplierOption) =&gt; o.perPieceSgd * (1 + (fees[o.supplier]?.cardFeePct ?? <span class="branch-1 cbranch-no" title="branch not covered" >0) / 1</span>00);
+  for (const l of lines) {
+    for (const o of l.options) o.effectivePerPieceSgd = r2(withCard(o));
+    if (l.suggested === 0) continue;
+    const cands = l.options.filter((o) =&gt; usable(l, o.supplier)).sort((a, b) =&gt; a.effectivePerPieceSgd - b.effectivePerPieceSgd);
+    l.supplier = cands[0]?.supplier ?? null;
+    if (!l.supplier) {
+      l.notes.push(l.options.length ? `needs ${l.suggested} but no supplier can deliver now (${l.options.map((o) =&gt; o.blocked ?? <span class="branch-1 cbranch-no" title="branch not covered" >`${o.supplier} has ${o.available ?? "?"}`)</span>.join("; ")})` : <span class="branch-1 cbranch-no" title="branch not covered" >`needs ${l.suggested} but no supplier prices this bar`)</span>;
+      // Nothing can be bought: the bounds must not force a buy (12-21 first plan: the 1 g Split-PAMP's
+      // only supplier was a blocked StoneX, minQty 1 made the agent's correct "0, hold" out of bounds).
+      l.suggested = 0; l.minQty = 0;
+    }
+  }
+  // A supplier with a flat order fee keeps its lines only if they save at least that fee over the next option.
+  for (const s of ["stonex", "bullionking"] as const) {
+    const flat = fees[s]?.flatFeeSgd ?? <span class="branch-1 cbranch-no" title="branch not covered" >0;</span>
+    const mine = lines.filter((l) =&gt; l.supplier === s);
+    if (!mine.length || flat &lt;= 0) continue;
+    const alt = (l: PlanLine) =&gt; l.options.filter((o) =&gt; o.supplier !== s &amp;&amp; usable(l, o.supplier)).<span class="fstat-no" title="function not covered" >sort((a</span>, b) =&gt; <span class="cstat-no" title="statement not covered" >a.effectivePerPieceSgd - b.effectivePerPieceSgd)</span>[0];
+    const saving = mine.reduce((t, l) =&gt; { const a = alt(l); const o = l.options.find((x) =&gt; x.supplier === s)!; return t + (a ? (a.effectivePerPieceSgd - o.effectivePerPieceSgd) * l.suggested : <span class="branch-1 cbranch-no" title="branch not covered" >Infinity); }</span>, 0);
+    if (saving &lt; flat) {
+      for (const l of mine) {
+        const a = alt(l);
+        l.supplier = a.supplier;
+        l.notes.push(`${s === "stonex" ? "StoneX" : <span class="branch-1 cbranch-no" title="branch not covered" >"BullionKing"} </span>would save S$${r2(saving)} on this order — less than its S$${r2(flat)} order fee`);
+      }
+    }
+  }
+  // Spread each flat fee over the pieces that stay with that supplier: what a piece really costs.
+  for (const s of ["stonex", "bullionking"] as const) {
+    const flat = fees[s]?.flatFeeSgd ?? <span class="branch-1 cbranch-no" title="branch not covered" >0;</span>
+    const pieces = lines.filter((l) =&gt; l.supplier === s).reduce((n, l) =&gt; n + l.suggested, 0);
+    if (flat &lt;= 0) continue;
+    for (const l of lines) for (const o of l.options) {
+      if (o.supplier === s) o.effectivePerPieceSgd = r2(withCard(o) + flat / Math.max(1, pieces + (l.supplier === s ? 0 : l.suggested)));
+    }
+  }
+&nbsp;
+  // ── Ceiling: own stock value now + this plan ──
+  const unitCost = (it: PlanInput) =&gt; Math.min(...it.options.map((o) =&gt; o.perPieceSgd).filter((n) =&gt; n &gt; 0), Infinity);
+  const costOf = new Map(items.map((it) =&gt; [it.productId, unitCost(it)]));
+  const valueNow = items.reduce((s, it) =&gt; s + (Number.isFinite(costOf.get(it.productId)!) ? it.ownInHand * costOf.get(it.productId)! : <span class="branch-1 cbranch-no" title="branch not covered" >0), 0</span>);
+  const planValue = () =&gt; lines.reduce((s, l) =&gt; s + (Number.isFinite(costOf.get(l.productId)!) ? l.suggested * costOf.get(l.productId)! : <span class="branch-1 cbranch-no" title="branch not covered" >0), 0</span>);
+  const trim = (cls: SalesClass, to: "min" | "zero") =&gt; {
+    for (const l of lines.filter((x) =&gt; x.cls === cls &amp;&amp; x.suggested &gt; 0)) {
+      <span class="missing-if-branch" title="if path not taken" >I</span>if (valueNow + planValue() &lt;= settings.stockValueCeilingSgd) <span class="cstat-no" title="statement not covered" >return;</span>
+      const next = to === "zero" ? 0 : l.minQty;
+      if (next &lt; l.suggested) { l.suggested = next; if (next === 0) l.supplier = null; l.notes.push(`trimmed to ${next} to stay within the S$${settings.stockValueCeilingSgd.toLocaleString("en-SG")} stock ceiling`); }
+    }
+  };
+  if (valueNow + planValue() &gt; settings.stockValueCeilingSgd) { trim("slow", "min"); trim("steady", "min"); trim("slow", "zero"); trim("fast", "min"); }
+  const pv = planValue();
+&nbsp;
+  const orders = (["stonex", "bullionking"] as const).map((s) =&gt; {
+    const ls = lines.filter((l) =&gt; l.supplier === s &amp;&amp; l.suggested &gt; 0);
+    const valueSgd = r2(ls.reduce((v, l) =&gt; v + l.suggested * (l.options.find((o) =&gt; o.supplier === s)?.perPieceSgd ?? <span class="branch-1 cbranch-no" title="branch not covered" >0), 0</span>));
+    const feeSgd = ls.length === 0 ? 0 : r2((fees[s]?.flatFeeSgd ?? <span class="branch-1 cbranch-no" title="branch not covered" >0) + v</span>alueSgd * (fees[s]?.cardFeePct ?? <span class="branch-1 cbranch-no" title="branch not covered" >0) / 1</span>00);
+    return { supplier: s, lines: ls.length, pieces: ls.reduce((n, l) =&gt; n + l.suggested, 0), valueSgd, feeSgd };
+  }).filter((o) =&gt; o.lines &gt; 0);
+&nbsp;
+  return {
+    runDay: ctx.runDay, window, lines,
+    ceiling: { ceilingSgd: settings.stockValueCeilingSgd, stockValueNowSgd: r2(valueNow), planValueSgd: r2(pv), overBySgd: r2(Math.max(0, valueNow + pv - settings.stockValueCeilingSgd)) },
+    orders,
+  };
+}
+&nbsp;
+/** The purchase orders a set of final lines makes, per supplier, with that supplier's fees. */
+export function ordersFor(lines: Array&lt;{ qty: number; supplier: SupplierKey | null; options: SupplierOption[] }&gt;, fees: FeeTerms): Plan["orders"] {
+  return (["stonex", "bullionking"] as const).map((s) =&gt; {
+    const ls = lines.filter((l) =&gt; l.supplier === s &amp;&amp; l.qty &gt; 0);
+    const valueSgd = r2(ls.reduce((v, l) =&gt; v + l.qty * (l.options.find((o) =&gt; o.supplier === s)?.perPieceSgd ?? <span class="branch-1 cbranch-no" title="branch not covered" >0), 0</span>));
+    const feeSgd = ls.length === 0 ? 0 : r2((fees[s]?.flatFeeSgd ?? <span class="branch-1 cbranch-no" title="branch not covered" >0) + v</span>alueSgd * (fees[s]?.cardFeePct ?? <span class="branch-1 cbranch-no" title="branch not covered" >0) / 1</span>00);
+    return { supplier: s, lines: ls.length, pieces: ls.reduce((n, l) =&gt; n + l.qty, 0), valueSgd, feeSgd };
+  }).filter((o) =&gt; o.lines &gt; 0);
+}
+&nbsp;
+/**
+ * The agent's answer for a line, checked against the plan: the quantity must be in [minQty, maxQty] and the
+ * supplier one of the line's usable options; anything else falls back to the code's baseline.
+ */
+export function boundedChoice(l: PlanLine, qty: unknown, supplier: unknown): { qty: number; supplier: SupplierKey | null; withinBounds: boolean } {
+  const q = typeof qty === "number" &amp;&amp; Number.isInteger(qty) &amp;&amp; qty &gt;= l.minQty &amp;&amp; qty &lt;= l.maxQty ? qty : null;
+  const s = typeof supplier === "string" &amp;&amp; l.options.some((o) =&gt; o.supplier === supplier &amp;&amp; !o.blocked) ? (supplier as SupplierKey) : null;
+  const finalQty = q ?? l.suggested;
+  return { qty: finalQty, supplier: finalQty === 0 ? null : (s ?? l.supplier), withinBounds: q != null &amp;&amp; (s != null || supplier == null) };
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-22T03:37:14.104Z
+            </div>
+        <script src="../../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../../sorter.js"></script>
+        <script src="../../../../block-navigation.js"></script>
+    </body>
+</html>
+    
