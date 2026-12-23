@@ -5,251 +5,266 @@ pre{background:#f4f4f0;padding:1em;border-radius:6px;overflow-x:auto}
 .k{font-weight:600}</style></head><body>
 <h1>k6 perf — smoke</h1>
 <p>Target: <code>https://1plus1gold.com</code></p>
-<p>Commit: <code>1aea6ca785f34ff6bb167d5adbc28d4ea06aad6d</code></p>
-<p>Run: <a href="https://github.com/developer-1plus1gold/1plus1gold/actions/runs/50887868187">view in GitHub Actions</a></p>
+<p>Commit: <code>aa12bce8d5fb2fdff656fe46ccc3d2d458666e0f</code></p>
+<p>Run: <a href="https://github.com/1PLUS1GOLD/1plus1gold/actions/runs/51206951038">view in GitHub Actions</a></p>
 <h2>Summary JSON</h2>
 <pre>{
     "root_group": {
-        "id": "d41d8cd98f00b204e9800998ecf8427e",
         "groups": {},
         "checks": {
             "GET / 2xx": {
-                "name": "GET / 2xx",
                 "path": "::GET / 2xx",
                 "id": "2c8a5706449b52855dbfbc3decebd78d",
-                "passes": 24,
-                "fails": 0
+                "passes": 21,
+                "fails": 0,
+                "name": "GET / 2xx"
             },
             "GET /api/products 2xx": {
-                "fails": 0,
                 "name": "GET /api/products 2xx",
                 "path": "::GET /api/products 2xx",
                 "id": "655c97e7741ac57fb7db72c0030d3747",
-                "passes": 24
+                "passes": 21,
+                "fails": 0
             },
             "GET /api/premiums 2xx": {
                 "name": "GET /api/premiums 2xx",
                 "path": "::GET /api/premiums 2xx",
                 "id": "933b00a9dc9630458548365974dd1623",
-                "passes": 24,
+                "passes": 21,
                 "fails": 0
             },
             "GET /api/fx-rates 2xx": {
                 "name": "GET /api/fx-rates 2xx",
                 "path": "::GET /api/fx-rates 2xx",
                 "id": "d1cf1936eb57f9f69c76a07e4443e99f",
-                "passes": 24,
+                "passes": 21,
                 "fails": 0
             },
             "POST /api/auth/whatsapp-otp responded": {
                 "name": "POST /api/auth/whatsapp-otp responded",
                 "path": "::POST /api/auth/whatsapp-otp responded",
                 "id": "db9447b95b7b9d402508706eb4539e9c",
-                "passes": 24,
+                "passes": 21,
                 "fails": 0
             },
             "POST /api/auth/passkey/signin/begin 2xx": {
+                "passes": 1,
+                "fails": 0,
                 "name": "POST /api/auth/passkey/signin/begin 2xx",
                 "path": "::POST /api/auth/passkey/signin/begin 2xx",
-                "id": "da81034187f77e78018a3b654c789d53",
-                "passes": 1,
-                "fails": 0
+                "id": "da81034187f77e78018a3b654c789d53"
             }
         },
         "name": "",
-        "path": ""
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e"
     },
     "metrics": {
-        "http_req_duration{name:warmup GET /api/premiums}": {
-            "p(95)": 451.325591,
-            "avg": 451.325591,
-            "min": 451.325591,
-            "med": 451.325591,
-            "max": 451.325591,
-            "p(90)": 451.325591,
+        "http_reqs": {
+            "count": 106,
+            "rate": 1.7545389792091381
+        },
+        "http_req_sending": {
+            "min": 0.008613,
+            "med": 0.022809,
+            "max": 0.33307,
+            "p(90)": 0.0534655,
+            "p(95)": 0.09316075,
+            "avg": 0.03715237735849056
+        },
+        "http_req_duration{name:warmup POST /api/auth/whatsapp-otp}": {
+            "avg": 2939.193047,
+            "min": 2939.193047,
+            "med": 2939.193047,
+            "max": 2939.193047,
+            "p(90)": 2939.193047,
+            "p(95)": 2939.193047,
             "thresholds": {
                 "max<60000": false
             }
         },
-        "http_req_duration{name:GET /api/premiums}": {
-            "med": 37.361864,
-            "max": 77.308063,
-            "p(90)": 52.31636160000001,
-            "p(95)": 60.29417249999999,
-            "avg": 39.95038282608695,
-            "min": 27.437236,
-            "thresholds": {
-                "p(95)<400": false
-            }
-        },
-        "http_req_sending": {
-            "p(90)": 0.100821,
-            "p(95)": 0.106149,
-            "avg": 0.06254281818181817,
-            "min": 0.018828,
-            "med": 0.045919,
-            "max": 0.349234
-        },
-        "http_req_waiting": {
-            "p(90)": 368.601093,
-            "p(95)": 560.62546,
-            "avg": 213.12509314049584,
-            "min": 6.331648,
-            "med": 43.057992,
-            "max": 2788.888547
-        },
-        "http_req_connecting": {
-            "p(90)": 0,
-            "p(95)": 0,
-            "avg": 0.0670118347107438,
-            "min": 0,
-            "med": 0,
-            "max": 8.108432
-        },
         "http_req_duration{name:POST /api/auth/passkey/signin/begin}": {
-            "p(90)": 353.621434,
-            "p(95)": 353.621434,
-            "avg": 353.621434,
-            "min": 353.621434,
-            "med": 353.621434,
-            "max": 353.621434,
+            "avg": 343.219516,
+            "min": 343.219516,
+            "med": 343.219516,
+            "max": 343.219516,
+            "p(90)": 343.219516,
+            "p(95)": 343.219516,
             "thresholds": {
                 "p(95)<800": false
             }
         },
-        "http_req_receiving": {
-            "avg": 92.0319472314049,
-            "min": 0.040696,
-            "med": 0.128248,
-            "max": 872.475019,
-            "p(90)": 441.451384,
-            "p(95)": 450.400664
-        },
-        "checks": {
-            "passes": 121,
-            "fails": 0,
-            "thresholds": {
-                "rate>0.95": false
-            },
-            "value": 1
-        },
-        "vus_max": {
-            "max": 1,
-            "value": 1,
-            "min": 1
-        },
-        "http_reqs": {
-            "count": 121,
-            "rate": 1.9802962091460314
-        },
-        "http_req_failed": {
-            "passes": 0,
-            "fails": 121,
-            "thresholds": {
-                "rate<0.01": false
-            },
-            "value": 0
-        },
-        "http_req_duration": {
-            "med": 43.2254,
-            "max": 2789.068126,
-            "p(90)": 813.808985,
-            "p(95)": 1121.450863,
-            "avg": 305.2195831900828,
-            "min": 6.537192
-        },
-        "http_req_duration{name:GET /api/fx-rates}": {
-            "max": 258.946818,
-            "p(90)": 64.7724824,
-            "p(95)": 90.56153359999996,
-            "avg": 53.57580565217391,
-            "min": 27.930057,
-            "med": 40.02031,
-            "thresholds": {
-                "p(95)<400": false
-            }
-        },
-        "http_req_duration{name:GET /api/products}": {
-            "p(95)": 52.137624100000004,
-            "avg": 42.111208565217396,
-            "min": 26.136119,
-            "med": 38.709925,
-            "max": 116.114497,
-            "p(90)": 51.256675200000004,
-            "thresholds": {
-                "p(95)<400": false
-            }
-        },
-        "http_req_duration{name:warmup GET /api/fx-rates}": {
-            "p(90)": 1016.763583,
-            "p(95)": 1016.763583,
-            "avg": 1016.763583,
-            "min": 1016.763583,
-            "med": 1016.763583,
-            "max": 1016.763583,
-            "thresholds": {
-                "max<60000": false
-            }
-        },
-        "http_req_duration{name:warmup GET /api/products}": {
-            "p(90)": 364.905907,
-            "p(95)": 364.905907,
-            "avg": 364.905907,
-            "min": 364.905907,
-            "med": 364.905907,
-            "max": 364.905907,
+        "http_req_duration{name:warmup GET /api/premiums}": {
+            "avg": 575.767862,
+            "min": 575.767862,
+            "med": 575.767862,
+            "max": 575.767862,
+            "p(90)": 575.767862,
+            "p(95)": 575.767862,
             "thresholds": {
                 "max<60000": false
             }
         },
         "http_req_duration{expected_response:true}": {
-            "med": 43.2254,
-            "max": 2789.068126,
-            "p(90)": 813.808985,
-            "p(95)": 1121.450863,
-            "avg": 305.2195831900828,
-            "min": 6.537192
+            "med": 37.252594,
+            "max": 3176.76983,
+            "p(90)": 1031.8202784999999,
+            "p(95)": 1704.26468725,
+            "avg": 370.68045918867927,
+            "min": 6.220471
         },
-        "http_req_duration{name:warmup GET /}": {
-            "med": 1121.450863,
-            "max": 1121.450863,
-            "p(90)": 1121.450863,
-            "p(95)": 1121.450863,
-            "avg": 1121.450863,
-            "min": 1121.450863,
+        "http_req_duration": {
+            "min": 6.220471,
+            "med": 37.252594,
+            "max": 3176.76983,
+            "p(90)": 1031.8202784999999,
+            "p(95)": 1704.26468725,
+            "avg": 370.68045918867927
+        },
+        "http_req_duration{name:warmup GET /api/fx-rates}": {
+            "avg": 1131.793707,
+            "min": 1131.793707,
+            "med": 1131.793707,
+            "max": 1131.793707,
+            "p(90)": 1131.793707,
+            "p(95)": 1131.793707,
             "thresholds": {
                 "max<60000": false
             }
         },
-        "http_req_duration{name:warmup POST /api/auth/whatsapp-otp}": {
-            "max": 2789.068126,
-            "p(90)": 2789.068126,
-            "p(95)": 2789.068126,
-            "avg": 2789.068126,
-            "min": 2789.068126,
-            "med": 2789.068126,
-            "thresholds": {
-                "max<60000": false
-            }
+        "http_req_connecting": {
+            "min": 0,
+            "med": 0,
+            "max": 9.525555,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.08986372641509435
         },
         "iteration_duration": {
-            "med": 2092.954449,
-            "max": 6880.020526,
-            "p(90)": 3696.5027744,
-            "p(95)": 4021.0547512499993,
-            "avg": 2545.8718852083334,
-            "min": 1887.160205
+            "avg": 2876.8626855238103,
+            "min": 1841.521994,
+            "med": 2127.824104,
+            "max": 9383.943342,
+            "p(90)": 4222.608075,
+            "p(95)": 5296.195064
+        },
+        "http_req_waiting": {
+            "avg": 258.45647991509423,
+            "min": 6.066539,
+            "med": 37.053676,
+            "max": 2939.045416,
+            "p(90)": 422.558863,
+            "p(95)": 1661.505162
+        },
+        "data_received": {
+            "count": 9395017,
+            "rate": 155508.71261162736
+        },
+        "http_req_duration{name:GET /api/fx-rates}": {
+            "avg": 43.868526599999996,
+            "min": 25.244294,
+            "med": 32.084885,
+            "max": 140.094172,
+            "p(90)": 66.97235560000011,
+            "p(95)": 135.57982615,
+            "thresholds": {
+                "p(95)<400": false
+            }
+        },
+        "http_req_duration{name:warmup GET /}": {
+            "p(90)": 3176.76983,
+            "p(95)": 3176.76983,
+            "avg": 3176.76983,
+            "min": 3176.76983,
+            "med": 3176.76983,
+            "max": 3176.76983,
+            "thresholds": {
+                "max<60000": false
+            }
+        },
+        "http_req_tls_handshaking": {
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.1328182075471698,
+            "min": 0,
+            "med": 0,
+            "max": 14.07873
+        },
+        "http_req_receiving": {
+            "max": 1334.215345,
+            "p(90)": 455.6797355,
+            "p(95)": 663.2097405,
+            "avg": 112.18682689622642,
+            "min": 0.01918,
+            "med": 0.11034150000000001
+        },
+        "data_sent": {
+            "count": 28021,
+            "rate": 463.8107239284836
+        },
+        "checks": {
+            "fails": 0,
+            "passes": 106,
+            "thresholds": {
+                "rate>0.95": false
+            },
+            "value": 1
+        },
+        "http_req_duration{name:warmup GET /api/products}": {
+            "min": 454.932112,
+            "med": 454.932112,
+            "max": 454.932112,
+            "p(90)": 454.932112,
+            "p(95)": 454.932112,
+            "avg": 454.932112,
+            "thresholds": {
+                "max<60000": false
+            }
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 106,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "http_req_duration{name:GET /api/premiums}": {
+            "p(90)": 50.29453410000007,
+            "p(95)": 96.27792310000002,
+            "avg": 41.15387815,
+            "min": 23.732932,
+            "med": 33.3375475,
+            "max": 126.504455,
+            "thresholds": {
+                "p(95)<400": false
+            }
         },
         "http_req_duration{name:GET /}": {
-            "p(95)": 939.1949768999999,
-            "avg": 800.6315097826089,
-            "min": 563.599657,
-            "med": 773.14647,
-            "max": 1241.163182,
-            "p(90)": 887.620984,
+            "avg": 896.7253856500001,
+            "min": 733.691771,
+            "med": 842.3168069999999,
+            "max": 1302.534727,
+            "p(90)": 1079.9492795000003,
+            "p(95)": 1220.1685851,
             "thresholds": {
                 "med<900": false,
                 "p(95)<3000": false
+            }
+        },
+        "iterations": {
+            "count": 21,
+            "rate": 0.3475973449376594
+        },
+        "http_req_duration{name:GET /api/products}": {
+            "p(95)": 73.81645410000002,
+            "avg": 42.5106417,
+            "min": 27.403193,
+            "med": 35.246486,
+            "max": 89.690633,
+            "p(90)": 68.34079960000001,
+            "thresholds": {
+                "p(95)<400": false
             }
         },
         "vus": {
@@ -257,41 +272,26 @@ pre{background:#f4f4f0;padding:1em;border-radius:6px;overflow-x:auto}
             "min": 1,
             "max": 1
         },
+        "vus_max": {
+            "value": 1,
+            "min": 1,
+            "max": 1
+        },
         "http_req_blocked": {
-            "med": 0.000331,
-            "max": 134.305361,
-            "p(90)": 0.000581,
-            "p(95)": 0.000661,
-            "avg": 1.11033081818182,
-            "min": 0.00017
-        },
-        "http_req_tls_handshaking": {
-            "p(95)": 0,
-            "avg": 0.40861588429752066,
-            "min": 0,
-            "med": 0,
-            "max": 49.442522,
-            "p(90)": 0
-        },
-        "data_sent": {
-            "count": 31808,
-            "rate": 520.5724117398096
-        },
-        "data_received": {
-            "count": 10776779,
-            "rate": 176373.6743843352
-        },
-        "iterations": {
-            "count": 24,
-            "rate": 0.39278602495458476
+            "avg": 0.9795627547169822,
+            "min": 0.00015,
+            "med": 0.000251,
+            "max": 103.805918,
+            "p(90)": 0.0003305,
+            "p(95)": 0.00037075
         },
         "http_req_duration{name:POST /api/auth/whatsapp-otp}": {
-            "max": 1893.878499,
-            "p(90)": 1800.1429694,
-            "p(95)": 1814.3153267999999,
-            "avg": 404.3586610869566,
-            "min": 6.537192,
-            "med": 29.436788,
+            "avg": 509.2641979,
+            "min": 6.220471,
+            "med": 18.3583935,
+            "max": 2802.398069,
+            "p(90)": 1850.302347,
+            "p(95)": 1957.7831849500008,
             "thresholds": {
                 "p(95)<3000": false
             }
