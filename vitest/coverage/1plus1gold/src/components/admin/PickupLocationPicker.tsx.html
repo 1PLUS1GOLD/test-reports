@@ -1,0 +1,352 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for 1plus1gold/src/components/admin/PickupLocationPicker.tsx</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../../prettify.css" />
+    <link rel="stylesheet" href="../../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../../index.html">All files</a> / <a href="index.html">1plus1gold/src/components/admin</a> PickupLocationPicker.tsx</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">80.7% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>46/57</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">63.15% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>24/38</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">81.25% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>13/16</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">94.87% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>37/39</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a></td><td class="line-coverage quiet"><span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">"use client";
+&nbsp;
+/**
+ * Dispatch, step "Book courier" → "Collect from" (Mukesh 2026-12-23): where the courier collects this
+ * parcel, and the sender on its label. The pick is saved on the order at once, so every Book button
+ * uses it. Nothing picked = the default at the collection time (lib/shipping/pickup-rules.ts), named here.
+ * Hidden while our own address is the only location. Once booked it only says where the driver was sent.
+ */
+import { useEffect, useId, useState } from "react";
+import {
+  collectionTime, courierUsesPickupLocation, defaultPickupAt, pickupAddressLine, pickupChangeBlocker, type PickupLocationView,
+} from "@/lib/shipping/pickup-rules";
+&nbsp;
+let shared: Promise&lt;PickupLocationView[]&gt; | null = null;
+function loadLocations(): Promise&lt;PickupLocationView[]&gt; {
+  <span class="missing-if-branch" title="else path not taken" >E</span>if (!shared) {
+    shared = fetch("/api/admin/pickup-locations")
+      .then((r) =&gt; { <span class="missing-if-branch" title="if path not taken" >I</span>if (!r.ok) <span class="cstat-no" title="statement not covered" >throw new Error(`HTTP ${r.status}`); r</span>eturn r.json(); })
+      .then((d) =&gt; (Array.isArray(d?.locations) ? d.locations as PickupLocationView[] : <span class="branch-1 cbranch-no" title="branch not covered" >[]))</span>
+      .<span class="fstat-no" title="function not covered" >catch((e</span>) =&gt; { <span class="cstat-no" title="statement not covered" >shared = null; <span class="cstat-no" title="statement not covered" >t</span>hrow e; }</span>);
+  }
+  return shared;
+}
+/** The settings panel changed something: read again next time. */
+export function forgetPickupLocations() { shared = null; }
+&nbsp;
+export interface PickupOrder {
+  id: string; status?: string | null; shipper?: string | null; shipper_status?: string | null; shipper_order_id?: string | null;
+  delivery_window_start?: string | null; pickup_location_id?: string | null;
+}
+&nbsp;
+export default function PickupLocationPicker({ order, onChange }: { order: PickupOrder; onChange: (id: string) =&gt; void }) {
+  const group = useId(); // per copy: Dispatch draws a parcel twice (see BookWhenChoice)
+  const [locations, setLocations] = useState&lt;PickupLocationView[] | null&gt;(null);
+  const [failed, setFailed] = useState(false);
+  const [saving, setSaving] = useState(false);
+  const [error, setError] = useState&lt;string | null&gt;(null);
+&nbsp;
+  useEffect(() =&gt; {
+    let live = true;
+    loadLocations().then((l) =&gt; { <span class="missing-if-branch" title="else path not taken" >E</span>if (live) setLocations(l); }).<span class="fstat-no" title="function not covered" >catch(() =&gt; {</span> <span class="cstat-no" title="statement not covered" >if (live) <span class="cstat-no" title="statement not covered" >setFailed(true); }</span></span>);
+    return () =&gt; { live = false; };
+  }, []);
+&nbsp;
+  <span class="missing-if-branch" title="if path not taken" >I</span>if (!courierUsesPickupLocation(order.shipper)) <span class="cstat-no" title="statement not covered" >return null;</span>
+  <span class="missing-if-branch" title="if path not taken" >I</span>if (failed) <span class="cstat-no" title="statement not covered" >return &lt;p role="alert" className="font-montserrat text-[11px]" style={{ color: "#E05050" }}&gt;Could not read the pickup locations — refresh before booking.&lt;/p&gt;;</span>
+  if (!locations) return null;
+&nbsp;
+  const fallback = defaultPickupAt(locations, collectionTime(order));
+  const current = locations.find((l) =&gt; l.id === order.pickup_location_id) ?? fallback;
+  const choices = locations.filter((l) =&gt; l.isActive || <span class="branch-1 cbranch-no" title="branch not covered" >l.id === current?.id)</span>;
+  if (!current || choices.length &lt; 2) return null;
+&nbsp;
+  if (pickupChangeBlocker(order)) {
+    return &lt;p className="font-montserrat text-[11px]" style={{ color: "var(--color-muted)" }}&gt;Collected from: &lt;span style={{ color: "var(--color-offwhite)" }}&gt;{current.label}&lt;/span&gt;&lt;/p&gt;;
+  }
+&nbsp;
+  const pick = async (id: string) =&gt; {
+    setSaving(true); setError(null);
+    try {
+      const res = await fetch(`/api/admin/orders/${order.id}/pickup-location`, {
+        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ pickupLocationId: id }),
+      });
+      const d = await res.json().<span class="fstat-no" title="function not covered" >catch(() =&gt; (<span class="cstat-no" title="statement not covered" >{</span>}))</span>;
+      <span class="missing-if-branch" title="if path not taken" >I</span>if (!res.ok) { <span class="cstat-no" title="statement not covered" >setError(d.error ?? "Could not save the pickup location"); <span class="cstat-no" title="statement not covered" >r</span>eturn; }</span>
+      onChange(id);
+    } catch {
+<span class="cstat-no" title="statement not covered" >      setError("Network error — the pickup location was not changed");</span>
+    } finally {
+      setSaving(false);
+    }
+  };
+&nbsp;
+  return (
+    &lt;div className="flex flex-col gap-1 font-montserrat text-[11px]" style={{ color: "var(--color-muted)" }}&gt;
+      &lt;div role="radiogroup" aria-label="Where the courier collects" className="flex items-center gap-x-3 gap-y-1 flex-wrap"&gt;
+        &lt;span&gt;Collect from:&lt;/span&gt;
+        {choices.map((l) =&gt; (
+          &lt;label key={l.id} className="inline-flex items-center gap-1 cursor-pointer"&gt;
+            &lt;input type="radio" name={group} checked={l.id === current.id} disabled={saving} onChange={() =&gt; void pick(l.id)} /&gt;
+            &lt;span style={{ color: l.id === current.id ? "var(--color-gold)" : undefined }}&gt;{l.label}{l.id === fallback?.id ? " (default)" : ""}&lt;/span&gt;
+          &lt;/label&gt;
+        ))}
+      &lt;/div&gt;
+      &lt;span&gt;{current.isShop ? current.line1 : <span class="branch-1 cbranch-no" title="branch not covered" >pickupAddressLine(current)}&lt;/span&gt;</span>
+      {error &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >&lt;span role="alert" style={{ color: "#E05050" }}&gt;{error}&lt;/span&gt;}</span>
+    &lt;/div&gt;
+  );
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2027-01-02T03:06:04.785Z
+            </div>
+        <script src="../../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../../sorter.js"></script>
+        <script src="../../../../block-navigation.js"></script>
+    </body>
+</html>
+    
